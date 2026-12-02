@@ -1,0 +1,16 @@
+# Archivos multimedia de referencia personales (no subir al repositorio)
+*.mp4
+*.jpeg
+*.jpg
+*.png
+*.webp
+
+# Copia embebida local solo para apertura por doble clic (file://);
+# en GitHub Pages / HTTP el .mp3 se reproduce directamente.
+audio-embed.js
+
+# Archivos del sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

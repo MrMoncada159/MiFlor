@@ -1,0 +1,41 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: #000000;
+  overscroll-behavior: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#art {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  display: block;
+  background: #000000;
+  cursor: pointer;
+}
+
+body.playing #art {
+  cursor: none;
+}
+
+/* Fuerza la descarga temprana de las fuentes para el atlas de glifos */
+body::before,
+body::after {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  visibility: hidden;
+}
+body::before { content: "@#%*+=-:."; font-family: "JetBrains Mono", monospace; }
+body::after  { content: "Flor Angelina"; font-family: "Great Vibes", cursive; }
